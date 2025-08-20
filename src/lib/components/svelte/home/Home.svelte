@@ -3,8 +3,8 @@
   import { GameManager } from '$lib/components/pixi/GameManager';
   import InputDebugger from '$lib/components/svelte/debug/EventDebugger.svelte';
   import TitlePanel from '$lib/components/svelte/home/TitlePanel.svelte';
-  import KeyboardInput from '$lib/components/svelte/keyVisualization/KeyboardInput.svelte';
-  import UnderConstruction from '$lib/components/svelte/home/UnderConstruction.svelte';
+  import KeyboardInput from '$lib/components/svelte/home/keyVisualization/KeyboardInput.svelte';
+  import UnderConstruction from '$lib/components/svelte/UnderConstruction.svelte';
   import { browser } from '$app/environment';
 
   let gameManager: GameManager;

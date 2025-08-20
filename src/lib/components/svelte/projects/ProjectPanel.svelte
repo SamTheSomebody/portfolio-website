@@ -128,7 +128,7 @@
 
 <style>
   .project-panel {
-    background: rgb(0, 0, 0);
+    background: rgba(0, 0, 0, 0.5);
     border: 1px solid rgb(255, 255, 255);
     border-radius: 1rem;
     backdrop-filter: blur(10px);
@@ -159,11 +159,9 @@
   }
 
   .image-container {
-    flex: 1;
-    height: 100%;
+    height: 300px;
     overflow: hidden;
     border-top: 1px solid white;
-    max-height: 300px;
   }
 
   .content-container {

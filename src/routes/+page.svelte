@@ -1,8 +1,8 @@
 <script lang="ts">
-  import Header from '$lib/components/svelte/home/Header.svelte';
+  import Header from '$lib/components/svelte/Header.svelte';
   import ProjectsOverlay from '$lib/components/svelte/projects/ProjectsOverlay.svelte';
-  import AboutOverlay from '$lib/components/svelte/home/AboutOverlay.svelte';
-  import WorkOverlay from '$lib/components/svelte/home/WorkOverlay.svelte';
+  import AboutOverlay from '$lib/components/svelte/about/AboutOverlay.svelte';
+  import WorkOverlay from '$lib/components/svelte/contact/WorkOverlay.svelte';
   import Home from '$lib/components/svelte/home/Home.svelte';
 
   let selectedTab = 'home';

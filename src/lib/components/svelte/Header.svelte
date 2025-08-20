@@ -63,7 +63,7 @@
   }
 
   .button:hover {
-    background: linear-gradient(180deg, #d21fdc 0%, #7e1abd 100%);
+    background: linear-gradient(180deg, #d31fdc9a 0%, #7e1abd9a 100%);
   }
 
   .button.selected {

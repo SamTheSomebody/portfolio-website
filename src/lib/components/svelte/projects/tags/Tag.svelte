@@ -2,7 +2,7 @@
   export let icon: string = '?';
   export let text: string = 'Null';
   export let textColor: string = '#ffffff';
-  export let backgroundColor: string = 'rgba(0, 0, 0, 0.8)';
+  export let backgroundColor: string = 'rgba(0, 0, 0, 0)';
   export let iconType: 'material' | 'svg' = 'material';
   export let showClose: boolean = false;
 </script>

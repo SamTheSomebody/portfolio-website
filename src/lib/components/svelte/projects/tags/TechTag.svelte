@@ -41,6 +41,7 @@
     pcb_design: { text: 'PCB Design', icon: 'developer_board', iconType: 'material' },
     hardware: { text: 'Hardware', icon: 'hardware', iconType: 'material' },
     animation: { text: 'Animation', icon: 'animation', iconType: 'material' },
+    git: { text: 'Git', icon: 'fork_right', iconType: 'material' },
   };
   $: config = techConfig[techType];
 
@@ -62,9 +63,7 @@
     iconType={config.iconType}
     text={config.text}
     textColor={isSelected ? '#ffffff' : '#ffffff'}
-    backgroundColor={isSelected
-      ? 'linear-gradient(45deg, rgba(255, 107, 107, 0.5), rgba(78, 205, 196, 0.5), rgba(69, 183, 209, 0.5), rgba(150, 206, 180, 0.5), rgba(254, 202, 87, 0.5), rgba(255, 159, 243, 0.5), rgba(84, 160, 255, 0.5))'
-      : 'rgba(0, 0, 0, 0.8)'}
+    backgroundColor={isSelected ? 'linear-gradient(200deg, #d31fdc55 0%, #7e1abd55 100%)' : 'rgba(0, 0, 0, 0.8)'}
     showClose={isSelected}
   />
 </div>

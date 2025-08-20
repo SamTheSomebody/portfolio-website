@@ -1,5 +1,8 @@
 export type Status = 'completed' | 'progress' | 'hold' | 'cancelled';
 export type Link = 'github' | 'live' | 'private';
+
+export type TechCategory = 'frontend' | 'backend' | 'game_engine' | 'languages' | 'misc';
+
 export type Tech =
   | 'svelte'
   | 'pixijs'
@@ -23,6 +26,12 @@ export type Tech =
   | 'firmware'
   | 'pcb_design'
   | 'hardware'
-  | 'animation';
+  | 'animation'
+  | 'git';
+
+export interface CategorizedTech {
+  category: TechCategory;
+  techs: Tech[];
+}
 
 export type ImageTagConfig = { text: string; icon: string; iconType: 'material' | 'svg' };
