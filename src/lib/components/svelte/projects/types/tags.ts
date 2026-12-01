@@ -21,7 +21,7 @@ export type Tech =
   | 'cli'
   | 'aws'
   | 'github_pages'
-  | 'cloudflare_pages'
+  | 'cloudflare_workers'
   | 'formspree'
   | 'no_cost'
   | 'firmware'

@@ -8,7 +8,7 @@ export const projects = [
     impact:
       'Shows my ability to merge creative design with strong technical execution, making a memorable first impression.',
     status: 'progress' as Status,
-    techStack: ['svelte', 'pixijs', 'typescript', 'cloudflare_pages', 'git'] as Tech[],
+    techStack: ['svelte', 'pixijs', 'typescript', 'cloudflare_workers', 'git'] as Tech[],
     links: [
       { url: 'https://github.com/samthesomebody/portfolio-website', type: 'github' as Link },
       { url: 'https://smul.dev/', type: 'live' as Link },

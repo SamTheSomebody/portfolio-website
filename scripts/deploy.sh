@@ -37,4 +37,4 @@ git checkout main
 
 echo "✅ Deployment triggered successfully!"
 echo "🌐 Your site will be available at: https://smul.dev/"
-echo "📊 Check deployment status at: https://dash.cloudflare.com (Workers & Pages)" 
+echo "📊 Check deployment status at: https://dash.cloudflare.com (Workers & Pages > portfolio-website)" 
