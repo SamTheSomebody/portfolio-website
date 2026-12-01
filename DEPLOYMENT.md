@@ -1,10 +1,9 @@
 # Deployment
 
-Cloudflare Pages builds and serves the site at https://smul.dev.
+A Cloudflare Worker (`portfolio-website`, static assets only, config in `wrangler.jsonc`) serves the site at https://smul.dev.
 
 - `main` is for development.
-- `production` is live: every push to it triggers a Cloudflare Pages build (`npm run build`, output `build`).
-- Pushes to other branches get preview URLs on `portfolio-website.pages.dev`.
+- `production` is live: every push to it builds (`npm run build`) and deploys `build/` with `npx wrangler deploy`.
 
 To deploy, run `./scripts/deploy.sh` (or `scripts\deploy.bat`) from a clean `main`. It merges `main` into `production` and pushes.
 
