@@ -7,7 +7,7 @@ export const techCategories: CategorizedTech[] = [
   },
   {
     category: 'backend',
-    techs: ['aws', 'github_pages', 'formspree', 'bubbletea', 'cobra'],
+    techs: ['aws', 'github_pages', 'cloudflare_pages', 'formspree', 'bubbletea', 'cobra'],
   },
   {
     category: 'game_engine',

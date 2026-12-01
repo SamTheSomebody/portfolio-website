@@ -31,6 +31,6 @@ echo Switching back to main branch...
 git checkout main
 
 echo Deployment triggered successfully!
-echo Your site will be available at: https://gamedevsam.com/
-echo Check deployment status at: https://github.com/samthesomebody/portfolio-website/actions
+echo Your site will be available at: https://smul.dev/
+echo Check deployment status at: https://dash.cloudflare.com (Workers & Pages)
 pause 

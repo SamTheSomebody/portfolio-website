@@ -35,6 +35,7 @@
     cli: { text: 'CLI', icon: 'terminal', iconType: 'material' },
     aws: { text: 'AWS', icon: awsIcon, iconType: 'svg' },
     github_pages: { text: 'GitHub Pages', icon: githubIcon, iconType: 'svg' },
+    cloudflare_pages: { text: 'Cloudflare Pages', icon: 'cloud', iconType: 'material' },
     formspree: { text: 'Formspree', icon: 'docs', iconType: 'material' },
     no_cost: { text: 'No Cost', icon: 'money_off', iconType: 'material' },
     firmware: { text: 'Firmware', icon: 'code', iconType: 'material' },
