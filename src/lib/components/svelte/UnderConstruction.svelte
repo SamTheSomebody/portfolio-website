@@ -23,9 +23,8 @@
 <style>
   .construction-banner {
     position: fixed;
-    bottom: 20px;
-    left: 50%;
-    transform: translate(-50%, 0);
+    top: 72px;
+    left: 20px;
     background: #e2665b;
     border: 2px solid #eeddaa;
     border-radius: 12px;
